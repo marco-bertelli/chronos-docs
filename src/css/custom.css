@@ -1,0 +1,134 @@
+/**
+ * CSS files with the .module.css suffix will be treated as CSS modules
+ * and scoped locally.
+ */
+
+.heroBanner {
+  padding: 4rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 2rem;
+  }
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.buttons a {
+  text-decoration: none;
+}
+
+.featureContainer {
+  display: flex;
+  align-items: center;
+  padding: 2rem 0;
+  width: 100%;
+}
+
+.featureContainer .col {
+  padding: 0 1rem;
+}
+
+.featureImage {
+  height: 200px;
+  width: 200px;
+}
+
+/* Custom colors for Chronos theme */
+:root {
+  --ifm-color-primary: #2e8555;
+  --ifm-color-primary-dark: #29784c;
+  --ifm-color-primary-darker: #277148;
+  --ifm-color-primary-darkest: #205d3b;
+  --ifm-color-primary-light: #33925d;
+  --ifm-color-primary-lighter: #359962;
+  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* For dark theme */
+[data-theme='dark'] {
+  --ifm-color-primary: #25c2a0;
+  --ifm-color-primary-dark: #21af90;
+  --ifm-color-primary-darker: #1fa588;
+  --ifm-color-primary-darkest: #1a8870;
+  --ifm-color-primary-light: #29d5b0;
+  --ifm-color-primary-lighter: #32d8b4;
+  --ifm-color-primary-lightest: #4fddbf;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Custom styles for code blocks */
+.theme-code-block {
+  margin: 1rem 0;
+}
+
+/* Table of contents styling */
+.table-of-contents__link {
+  font-size: 0.875rem;
+}
+
+/* Feature comparison table styling */
+.feature-comparison-table {
+  margin: 2rem 0;
+}
+
+.feature-comparison-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.feature-comparison-table th,
+.feature-comparison-table td {
+  padding: 0.75rem;
+  text-align: center;
+  border: 1px solid var(--ifm-table-border-color);
+}
+
+.feature-comparison-table th {
+  background-color: var(--ifm-table-head-background);
+  font-weight: bold;
+}
+
+/* Badges styling */
+.npm-badge {
+  margin-right: 0.5rem;
+}
+
+/* Installation command styling */
+.installation-command {
+  background-color: var(--ifm-code-background);
+  padding: 1rem;
+  border-radius: 0.375rem;
+  font-family: var(--ifm-font-family-monospace);
+  margin: 1rem 0;
+}
+
+/* Alert boxes */
+.alert {
+  margin: 1rem 0;
+  padding: 1rem;
+  border-radius: 0.375rem;
+  border-left: 4px solid;
+}
+
+.alert--info {
+  border-left-color: var(--ifm-color-info);
+  background-color: var(--ifm-alert-background-color);
+}
+
+.alert--warning {
+  border-left-color: var(--ifm-color-warning);
+  background-color: var(--ifm-alert-background-color);
+}
